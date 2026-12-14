@@ -1,4 +1,4 @@
-# NeetCode Solutions — @Och1r1
+# NeetCode Solutions — @Och1r1 - restarting neetcode again, this time on Python
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
